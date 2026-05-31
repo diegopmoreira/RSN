@@ -1,0 +1,1166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!-- Meta Pixel Code -->
+  <script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1395509698785511');
+fbq('track', 'PageView');
+  </script>
+  <!-- End Meta Pixel Code -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rotina sem Neurose — Diego Moreira</title>
+  <meta name="description" content="Uma masterclass clínica para montar uma rotina executável, cumprir teus deveres e atravessar 14 dias sem depender de motivação ou planner perfeito.">
+  <meta property="og:title" content="Rotina sem Neurose — Diego Moreira">
+  <meta property="og:description" content="Leitura clínica + plano de execução para cumprir teus deveres com a semana real que tu tem.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://mhp.odiegomoreira.com.br/rsn/foto-diego.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f7f7f5;
+      --paper: #fcfcfa;
+      --surface: #ffffff;
+      --muted-surface: #eeeeeb;
+      --ink: #111111;
+      --ink-soft: #2f312f;
+      --muted: #646661;
+      --line: #deded9;
+      --line-strong: #c6c6bd;
+      --amber: #b9812d;
+      --amber-dark: #8b611f;
+      --amber-soft: #eee6d7;
+      --charcoal: #171717;
+      --max: 1120px;
+      --narrow: 780px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 18px;
+      line-height: 1.62;
+      text-rendering: optimizeLegibility;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    strong {
+      color: var(--ink);
+      font-weight: 780;
+    }
+
+    .shell,
+    .narrow {
+      margin: 0 auto;
+      width: min(var(--max), calc(100% - 40px));
+    }
+
+    .narrow {
+      width: min(var(--narrow), calc(100% - 40px));
+    }
+
+    .section {
+      border-top: 1px solid var(--line);
+      padding: 74px 0;
+    }
+
+    .section.is-muted {
+      background: var(--muted-surface);
+    }
+
+    .section.is-dark {
+      background: var(--charcoal);
+      color: #fffaf0;
+    }
+
+    .section.is-dark p,
+    .section.is-dark li,
+    .section.is-dark .section-lead {
+      color: rgba(255, 250, 240, 0.78);
+    }
+
+    h1,
+    h2,
+    h3 {
+      color: var(--ink);
+      font-family: "Lora", Georgia, serif;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+
+    .section.is-dark h2,
+    .section.is-dark h3 {
+      color: #fffaf0;
+    }
+
+    h1 {
+      font-size: 3.55rem;
+      line-height: 1.03;
+      max-width: 850px;
+    }
+
+    h2 {
+      font-size: 2.65rem;
+      line-height: 1.08;
+      margin-bottom: 18px;
+      max-width: 760px;
+    }
+
+    h3 {
+      font-size: 1.2rem;
+      line-height: 1.22;
+    }
+
+    p + p {
+      margin-top: 14px;
+    }
+
+    ul,
+    ol {
+      list-style: none;
+    }
+
+    .eyebrow {
+      color: var(--amber-dark);
+      font-size: 0.76rem;
+      font-weight: 800;
+      letter-spacing: 0;
+      margin-bottom: 12px;
+      text-transform: uppercase;
+    }
+
+    .section-lead {
+      color: var(--ink-soft);
+      font-size: 1.08rem;
+      line-height: 1.55;
+      margin-bottom: 26px;
+      max-width: 760px;
+    }
+
+    .cta {
+      align-items: center;
+      background: var(--amber);
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      border-radius: 6px;
+      color: #111;
+      display: inline-flex;
+      font-size: 1rem;
+      font-weight: 800;
+      justify-content: center;
+      min-height: 56px;
+      padding: 0 24px;
+      text-align: center;
+      text-decoration: none;
+      transition: background 0.16s ease, transform 0.16s ease;
+    }
+
+    .cta:hover,
+    .cta:focus-visible {
+      background: #c9933f;
+      transform: translateY(-1px);
+    }
+
+    .cta-note {
+      color: var(--muted);
+      font-size: 0.88rem;
+      font-weight: 650;
+      line-height: 1.35;
+      margin-top: 12px;
+    }
+
+    .topline {
+      background: rgba(252, 252, 250, 0.96);
+      border-bottom: 1px solid var(--line);
+      padding: 16px 0;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .topline-inner {
+      align-items: center;
+      display: flex;
+      gap: 20px;
+      justify-content: space-between;
+    }
+
+    .brand {
+      font-size: 0.78rem;
+      font-weight: 850;
+      letter-spacing: 0;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .top-links {
+      align-items: center;
+      display: flex;
+      gap: 18px;
+    }
+
+    .top-links a {
+      color: var(--muted);
+      font-size: 0.82rem;
+      font-weight: 760;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .top-links a:hover,
+    .top-links a:focus-visible {
+      color: var(--ink);
+    }
+
+    .hero {
+      background: var(--paper);
+      padding: 58px 0 62px;
+    }
+
+    .hero-grid {
+      align-items: end;
+      display: grid;
+      gap: 40px;
+      grid-template-columns: minmax(0, 1.08fr) 360px;
+    }
+
+    .hero-subhead {
+      color: var(--ink-soft);
+      font-size: 1.18rem;
+      font-weight: 650;
+      line-height: 1.5;
+      margin-top: 20px;
+      max-width: 710px;
+    }
+
+    .hero-line {
+      border-left: 3px solid var(--amber);
+      color: var(--ink-soft);
+      margin-top: 18px;
+      max-width: 680px;
+      padding-left: 16px;
+    }
+
+    .hero-actions {
+      margin-top: 26px;
+    }
+
+    .hero-proof {
+      border-top: 1px solid var(--line);
+      display: grid;
+      gap: 0;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      margin-top: 28px;
+      max-width: 780px;
+    }
+
+    .hero-proof li {
+      border-right: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.86rem;
+      font-weight: 700;
+      line-height: 1.34;
+      padding: 14px 14px 0 0;
+    }
+
+    .hero-proof li:last-child {
+      border-right: 0;
+    }
+
+    .hero-proof strong {
+      display: block;
+      font-family: "Lora", Georgia, serif;
+      font-size: 1.15rem;
+      line-height: 1.12;
+      margin-bottom: 3px;
+    }
+
+    .hero-photo {
+      border: 1px solid var(--line-strong);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .hero-photo img {
+      aspect-ratio: 4 / 5;
+      height: 100%;
+      object-fit: cover;
+      object-position: 55% 50%;
+      width: 100%;
+    }
+
+    .hero-photo-caption {
+      background: var(--charcoal);
+      color: rgba(255, 250, 240, 0.78);
+      font-size: 0.84rem;
+      font-weight: 700;
+      line-height: 1.35;
+      padding: 14px 16px;
+    }
+
+    .compact-grid {
+      display: grid;
+      gap: 18px;
+      grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+    }
+
+    .quote-line {
+      border-bottom: 2px solid var(--amber);
+      border-top: 2px solid var(--amber);
+      font-family: "Lora", Georgia, serif;
+      font-size: 1.38rem;
+      font-weight: 700;
+      line-height: 1.25;
+      padding: 18px 0;
+    }
+
+    .cycle {
+      display: grid;
+      gap: 10px;
+      margin-top: 22px;
+    }
+
+    .cycle li {
+      align-items: baseline;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      color: var(--ink-soft);
+      display: grid;
+      gap: 12px;
+      grid-template-columns: 36px 1fr;
+      padding: 14px 16px;
+    }
+
+    .cycle b {
+      color: var(--amber-dark);
+      font-size: 0.78rem;
+      font-weight: 850;
+    }
+
+    .note {
+      background: var(--surface);
+      border-left: 3px solid var(--amber);
+      color: var(--muted);
+      font-size: 0.94rem;
+      line-height: 1.5;
+      margin-top: 18px;
+      padding: 14px 16px;
+    }
+
+    .author {
+      align-items: center;
+      display: grid;
+      gap: 34px;
+      grid-template-columns: 0.92fr 1.08fr;
+    }
+
+    .author-photo {
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .author-photo img {
+      aspect-ratio: 16 / 10;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      width: 100%;
+    }
+
+    .credential {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      color: var(--muted);
+      display: inline-block;
+      font-size: 0.88rem;
+      font-weight: 780;
+      margin: 10px 0 14px;
+      padding: 8px 10px;
+    }
+
+    .principles {
+      display: grid;
+      gap: 14px;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      margin-top: 24px;
+    }
+
+    .principle {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 20px;
+    }
+
+    .principle span {
+      color: var(--amber-dark);
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 850;
+      margin-bottom: 8px;
+    }
+
+    .principle p {
+      color: var(--ink-soft);
+      font-size: 0.96rem;
+      line-height: 1.48;
+      margin-top: 10px;
+    }
+
+    .portraits {
+      display: grid;
+      gap: 14px;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      margin-top: 24px;
+    }
+
+    .portrait {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 22px;
+    }
+
+    .portrait span {
+      color: var(--amber-dark);
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 850;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+    }
+
+    .portrait p {
+      color: var(--ink-soft);
+      font-size: 0.96rem;
+      line-height: 1.5;
+      margin-top: 10px;
+    }
+
+    .mark-line {
+      background: var(--charcoal);
+      border-radius: 8px;
+      color: #fffaf0;
+      font-family: "Lora", Georgia, serif;
+      font-size: 1.55rem;
+      font-weight: 700;
+      line-height: 1.24;
+      margin-top: 24px;
+      padding: 24px;
+      text-align: center;
+    }
+
+    .offer-grid {
+      display: grid;
+      gap: 22px;
+      grid-template-columns: minmax(0, 1fr) 380px;
+      margin-top: 26px;
+    }
+
+    .offer-list,
+    .price-box {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 26px;
+    }
+
+    .offer-list {
+      display: grid;
+      gap: 14px;
+    }
+
+    .offer-list li {
+      color: var(--ink-soft);
+      padding-left: 28px;
+      position: relative;
+    }
+
+    .offer-list li::before {
+      color: var(--amber-dark);
+      content: "✓";
+      font-weight: 900;
+      left: 0;
+      position: absolute;
+      top: 0;
+    }
+
+    .section.is-dark .offer-list li,
+    .section.is-dark .offer-list p,
+    .section.is-dark .price-box p {
+      color: var(--ink-soft);
+    }
+
+    .section.is-dark .price-box .cta-note,
+    .section.is-dark .price-box .installments,
+    .section.is-dark .price-box .trust-row span,
+    .section.is-dark .price-box .price-label {
+      color: var(--muted);
+    }
+
+    .section.is-dark .price-box .price,
+    .section.is-dark .anti-box h3 {
+      color: var(--ink);
+    }
+
+    .anti-box {
+      border-top: 1px solid var(--line);
+      margin-top: 6px;
+      padding-top: 18px;
+    }
+
+    .anti-box h3 {
+      color: var(--ink);
+      margin-bottom: 8px;
+    }
+
+    .price-box {
+      align-self: start;
+      position: sticky;
+      text-align: center;
+      top: 84px;
+    }
+
+    .price-label {
+      color: var(--muted);
+      font-size: 0.78rem;
+      font-weight: 850;
+      text-transform: uppercase;
+    }
+
+    .price {
+      display: block;
+      font-family: "Lora", Georgia, serif;
+      font-size: 4rem;
+      font-weight: 700;
+      line-height: 1;
+      margin: 14px 0 4px;
+    }
+
+    .installments {
+      color: var(--muted);
+      font-size: 0.98rem;
+      font-weight: 700;
+      margin-bottom: 22px;
+    }
+
+    .price-box .cta {
+      width: 100%;
+    }
+
+    .trust-row {
+      border-top: 1px solid var(--line);
+      display: grid;
+      gap: 8px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      margin-top: 18px;
+      padding-top: 16px;
+      text-align: left;
+    }
+
+    .trust-row span {
+      color: var(--muted);
+      font-size: 0.82rem;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+
+    .fit-grid {
+      display: grid;
+      gap: 18px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      margin-top: 24px;
+    }
+
+    .fit {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 22px;
+    }
+
+    .fit h3 {
+      margin-bottom: 12px;
+    }
+
+    .fit li {
+      color: var(--ink-soft);
+      padding-left: 20px;
+      position: relative;
+    }
+
+    .fit li + li {
+      margin-top: 8px;
+    }
+
+    .fit li::before {
+      background: var(--amber);
+      content: "";
+      height: 7px;
+      left: 0;
+      position: absolute;
+      top: 0.7em;
+      width: 7px;
+    }
+
+    .faq-wrap {
+      display: grid;
+      gap: 28px;
+      grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.22fr);
+    }
+
+    details {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 17px 19px;
+    }
+
+    details + details {
+      margin-top: 10px;
+    }
+
+    summary {
+      align-items: center;
+      cursor: pointer;
+      display: flex;
+      gap: 16px;
+      justify-content: space-between;
+      font-weight: 800;
+      list-style: none;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    summary::after {
+      color: var(--amber-dark);
+      content: "+";
+      flex: 0 0 auto;
+      font-size: 1.2rem;
+      line-height: 1;
+    }
+
+    details[open] summary::after {
+      content: "−";
+    }
+
+    details p {
+      color: var(--ink-soft);
+      margin-top: 10px;
+    }
+
+    .final {
+      text-align: center;
+    }
+
+    .final h2 {
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .final p {
+      color: rgba(255, 250, 240, 0.76);
+      margin-left: auto;
+      margin-right: auto;
+      max-width: 680px;
+    }
+
+    footer {
+      background: #10100f;
+      color: rgba(255, 250, 240, 0.72);
+      padding: 30px 0;
+    }
+
+    .footer-inner {
+      align-items: center;
+      display: flex;
+      gap: 18px;
+      justify-content: space-between;
+    }
+
+    .footer-inner p {
+      font-size: 0.9rem;
+    }
+
+    .footer-inner a {
+      color: rgba(255, 250, 240, 0.72);
+      font-size: 0.9rem;
+    }
+
+    .mobile-buy-bar {
+      display: none;
+    }
+
+    @media (max-width: 980px) {
+      h1 {
+        font-size: 3rem;
+      }
+
+      h2 {
+        font-size: 2.24rem;
+      }
+
+      .hero-grid,
+      .compact-grid,
+      .author,
+      .offer-grid,
+      .faq-wrap {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-photo {
+        max-width: 560px;
+      }
+
+      .principles {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .portraits {
+        grid-template-columns: 1fr;
+      }
+
+      .price-box {
+        position: static;
+      }
+    }
+
+    @media (max-width: 680px) {
+      body {
+        font-size: 16px;
+      }
+
+      .shell,
+      .narrow {
+        width: min(100% - 28px, var(--max));
+      }
+
+      .topline {
+        position: static;
+      }
+
+      .topline-inner {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .top-links {
+        gap: 14px;
+        overflow-x: auto;
+        width: 100%;
+      }
+
+      .section {
+        padding: 54px 0;
+      }
+
+      .hero {
+        padding: 38px 0 48px;
+      }
+
+      h1 {
+        font-size: 2.18rem;
+      }
+
+      h2 {
+        font-size: 1.86rem;
+      }
+
+      .hero-subhead,
+      .section-lead {
+        font-size: 1.02rem;
+      }
+
+      .cta {
+        width: 100%;
+      }
+
+      .hero-proof {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .hero-proof li {
+        border-bottom: 1px solid var(--line);
+        padding-bottom: 12px;
+      }
+
+      .hero-proof li:nth-child(2) {
+        border-right: 0;
+      }
+
+      .hero-proof li:nth-child(n + 3) {
+        border-bottom: 0;
+      }
+
+      .hero-photo img {
+        aspect-ratio: 16 / 10;
+      }
+
+      .principles,
+      .portraits,
+      .fit-grid,
+      .trust-row {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-inner {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+    }
+
+    @media (max-width: 480px) {
+      body {
+        padding-bottom: 80px;
+      }
+
+      .mobile-buy-bar {
+        align-items: center;
+        background: rgba(23, 23, 23, 0.96);
+        border-top: 1px solid rgba(255, 255, 255, 0.12);
+        bottom: 0;
+        color: #fffaf0;
+        display: grid;
+        gap: 10px;
+        grid-template-columns: 1fr auto;
+        left: 0;
+        padding: 10px 14px;
+        position: fixed;
+        right: 0;
+        z-index: 20;
+      }
+
+      .mobile-buy-bar span {
+        font-size: 0.86rem;
+        font-weight: 800;
+        line-height: 1.2;
+      }
+
+      .mobile-buy-bar small {
+        color: rgba(255, 250, 240, 0.68);
+        display: block;
+        font-size: 0.72rem;
+        font-weight: 650;
+      }
+
+      .mobile-buy-bar .cta {
+        min-height: 44px;
+        padding: 0 14px;
+        width: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+  <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1395509698785511&ev=PageView&noscript=1" alt=""></noscript>
+
+  <div class="topline">
+    <div class="shell topline-inner">
+      <div class="brand">Rotina sem Neurose</div>
+      <nav class="top-links" aria-label="Navegação principal">
+        <a href="#metodo">Método</a>
+        <a href="#diego">Diego</a>
+        <a href="#oferta">Oferta</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </div>
+  </div>
+
+  <header class="hero">
+    <div class="shell hero-grid">
+      <div>
+        <p class="eyebrow">Masterclass clínica · Diego Moreira</p>
+        <h1>Tu faz lista todo domingo. Na quarta, já não cumpriu nada.</h1>
+        <p class="hero-subhead">Aprende a cumprir teus deveres com a semana real que tu tem: sono ruim, imprevisto, família, corpo cansado e terça-feira difícil.</p>
+        <p class="hero-line">Se 5 AM Club, Pomodoro, planner milimétrico e Atomic Habits não duraram duas semanas, talvez o problema não seja falta de técnica. Talvez tu esteja planejando para uma versão tua que não existe.</p>
+        <div class="hero-actions">
+          <a href="https://pay.kiwify.com.br/Io087cv" class="cta" data-checkout>Quero executar de verdade</a>
+          <p class="cta-note">Acesso imediato · R$67 · Garantia incondicional de 7 dias</p>
+        </div>
+        <ul class="hero-proof" aria-label="Resumo do produto">
+          <li><strong>1h11</strong> masterclass clínica</li>
+          <li><strong>14 dias</strong> plano de constância</li>
+          <li><strong>8 exercícios</strong> caderno de ativação</li>
+          <li><strong>IA guiada</strong> revisão do teu plano</li>
+        </ul>
+      </div>
+
+      <figure class="hero-photo">
+        <img src="foto-diego.jpg" width="1000" height="680" alt="Diego Moreira, psicólogo clínico">
+        <figcaption class="hero-photo-caption">Diego Moreira · Psicólogo clínico e supervisor de psicoterapeutas</figcaption>
+      </figure>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="metodo" aria-labelledby="metodo-title">
+      <div class="shell compact-grid">
+        <div>
+          <p class="eyebrow">O mecanismo</p>
+          <h2 id="metodo-title">O teu problema não é só agenda. É fuga.</h2>
+          <p class="section-lead">Tu não falha porque não sabe planejar. Tu falha porque planeja para um homem descansado, estável, sem família, sem corpo e sem aversão.</p>
+          <p class="quote-line">Rotina fantasiosa gera culpa. Culpa vira aversão. Aversão vira fuga. Fuga vira mais uma lista no domingo.</p>
+        </div>
+        <div>
+          <ol class="cycle" aria-label="Ciclo da fuga">
+            <li><b>01</b><span>Tu monta uma rotina para uma versão idealizada de ti.</span></li>
+            <li><b>02</b><span>A semana real chega e derruba o planejamento.</span></li>
+            <li><b>03</b><span>A culpa vira fuga: scroll, açúcar, pornô, outro planner.</span></li>
+            <li><b>04</b><span>A solução não é mais técnica. É leitura correta + execução mínima.</span></li>
+          </ol>
+          <p class="note"><strong>A tradição clínica clássica chama isso de acídia</strong> — uma tristeza diante do que vale a pena. Não é cansaço. Não é depressão. É a sensação de aversão a fazer aquilo que tu sabe que deveria fazer. Os antigos catalogaram esse sintoma há 1.500 anos. A indústria moderna de produtividade fingiu que não existe — e te vende técnica para um problema que é clínico.</p>
+          <p class="note">Se tu tem diagnóstico ou faz tratamento para TDAH, mantém teu acompanhamento. A proposta aqui é organizar sono, estímulo, fuga, sentido e deveres para melhorar a camada prática da execução.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section is-muted" aria-labelledby="retratos-title">
+      <div class="shell">
+        <p class="eyebrow">Os 3 retratos</p>
+        <h2 id="retratos-title">Provavelmente tu é um destes três.</h2>
+        <p class="section-lead">O problema não é genérico. Toda paralisia tem uma cara. Olha qual delas é a tua.</p>
+        <div class="portraits">
+          <article class="portrait">
+            <span>Retrato 1</span>
+            <h3>O Avatar de Internet</h3>
+            <p>Planeja a manhã para o stories. Quer a foto do treino, do café com amoras, da leitura matinal. A vida depois da câmera é uma bagunça. Vive pro feed, não pra si.</p>
+          </article>
+          <article class="portrait">
+            <span>Retrato 2</span>
+            <h3>O Megalomaníaco do Domingo</h3>
+            <p>Planeja acordar às 5h, ler 50 páginas de clássico, treinar 1h, trabalhar 10h focado. Ignora que tem bebê chorando, que dormiu 5h, que é um ser humano. Domingo seguinte, mesma agenda heroica.</p>
+          </article>
+          <article class="portrait">
+            <span>Retrato 3</span>
+            <h3>O Domador do Relógio</h3>
+            <p>Planner milimétrico. Tarefa em 30min, banheiro em 2min, almoço em 15. Surto a cada imprevisto. A vida vira uma planilha quebrando. Confunde controle com maturidade.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section is-muted" id="diego" aria-labelledby="diego-title">
+      <div class="shell author">
+        <div class="author-photo">
+          <img src="foto-diego.jpg" width="1000" height="680" loading="lazy" alt="Diego Moreira sorrindo em seu consultório">
+        </div>
+        <div>
+          <p class="eyebrow">Autoridade clínica</p>
+          <h2 id="diego-title">Tu não é um caso perdido. Tu é um caso comum.</h2>
+          <p>Sou Diego Moreira, psicólogo clínico há mais de uma década. Atendo no consultório, supervisiono outros psicoterapeutas, e trabalho com um único tipo de homem: aquele que sabe exatamente o que devia fazer, mas trava no momento de executar.</p>
+          <div class="credential">Psicólogo clínico · Supervisor de psicoterapeutas</div>
+          <p>Engenheiros. Programadores. Médicos. Empresários. Pais de família. Inteligentes. Funcionais por fora. Travados no mesmo padrão há anos por dentro.</p>
+          <p>O que eu descobri em dez anos atendendo esse cara é que o problema dele nunca foi falta de inteligência. Foi tratamento errado. Ele foi tratado como TDAH quando o problema era moral. Foi tratado como falta de disciplina quando o problema era afetivo.</p>
+          <p>E ninguém tinha coragem de dizer isso pra ele. Eu tenho.</p>
+          <p><strong>O que tu vai ver aqui não é motivação. Não é técnica. É diagnóstico clínico + plano de execução.</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="principios" aria-labelledby="principios-title">
+      <div class="shell">
+        <p class="eyebrow">A solução</p>
+        <h2 id="principios-title">Os 4 movimentos da reconstrução</h2>
+        <p class="section-lead">A ordem é simples: primeiro sustentar o corpo, depois ordenar deveres, reduzir a fantasia e executar com o dia real.</p>
+        <div class="principles">
+          <article class="principle">
+            <span>01</span>
+            <h3>Infraestrutura biológica</h3>
+            <p>Sono, movimento, luz solar e comida real. Sem corpo, não há vontade que aguente.</p>
+          </article>
+          <article class="principle">
+            <span>02</span>
+            <h3>Deveres antes de projetos</h3>
+            <p>Adulto começa por quem depende dele. Projeto eletivo entra depois do dever de estado.</p>
+          </article>
+          <article class="principle">
+            <span>03</span>
+            <h3>Constância sem heroísmo</h3>
+            <p>60% todo dia vence performance máxima três vezes por semana e colapso no quarto dia.</p>
+          </article>
+          <article class="principle">
+            <span>04</span>
+            <h3>Sistema Solar</h3>
+            <p>Um Sol inegociável, planetas importantes e Plutões que podem cair sem culpa quando o caos vem.</p>
+          </article>
+        </div>
+        <div class="mark-line">Tua rotina não funciona porque ela é uma fantasia narcisista.</div>
+      </div>
+    </section>
+
+    <section class="section is-dark" id="oferta" aria-labelledby="oferta-title">
+      <div class="shell">
+        <p class="eyebrow">O que tu recebe</p>
+        <h2 id="oferta-title">Uma aula, um caderno e 14 dias para sair da fantasia.</h2>
+        <p class="section-lead">Tu compra uma forma de ler tua fuga, reorganizar teus deveres e montar uma rotina que aguenta uma terça-feira real.</p>
+        <div class="offer-grid">
+          <div class="offer-list">
+            <ul>
+              <li>Masterclass completa “Rotina sem Neurose” — 1h11 de aula em 4 blocos navegáveis</li>
+              <li>Mapa das 6 Filhas da Acídia — ferramenta clínica clássica para identificar onde tu costuma escapar</li>
+              <li>Caderno de Ativação — 8 exercícios para preencher à mão ou no digital</li>
+              <li>Plano de Constância de 14 dias — começo prático a partir de amanhã</li>
+              <li>Área de membros vitalícia — acesso em qualquer dispositivo</li>
+            </ul>
+            <div class="anti-box">
+              <h3>Anti-Procrastinador</h3>
+              <p>Uma IA treinada com a lógica clínica do curso para ler tuas respostas, apontar tua fuga principal e sugerir 2 ou 3 ajustes concretos. Não substitui terapia. Serve para revisar tua execução.</p>
+            </div>
+          </div>
+
+          <aside class="price-box">
+            <div class="price-label">Investimento único</div>
+            <span class="price">R$67</span>
+            <div class="installments">ou 12x de R$6,71</div>
+            <a href="https://pay.kiwify.com.br/Io087cv" class="cta" data-checkout>Quero começar por R$67</a>
+            <p class="cta-note">Acesso imediato · Garantia incondicional de 7 dias</p>
+            <div class="trust-row" aria-label="Detalhes da compra">
+              <span>Compra segura via Kiwify</span>
+              <span>Pix ou cartão</span>
+              <span>Acesso por e-mail</span>
+              <span>Acesso vitalício</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="encaixe-title">
+      <div class="shell">
+        <p class="eyebrow">Encaixe</p>
+        <h2 id="encaixe-title">É pra ti se tu sabe o que deve fazer e foge mesmo assim.</h2>
+        <div class="fit-grid">
+          <article class="fit">
+            <h3>É pra ti se:</h3>
+            <ul>
+              <li>Tu faz lista no domingo e larga na quarta</li>
+              <li>Tu procrastina o essencial e aperfeiçoa o secundário</li>
+              <li>Tu quer cumprir deveres sem depender de motivação</li>
+              <li>Tu aceita um plano simples, honesto e repetível por 14 dias</li>
+            </ul>
+          </article>
+          <article class="fit">
+            <h3>Não é pra ti se:</h3>
+            <ul>
+              <li>Tu quer mais uma técnica pra colar na geladeira</li>
+              <li>Tu acha que mais um app vai resolver o que cinco já não resolveram</li>
+              <li>Tu quer ser elogiado, animado e poupado da verdade</li>
+              <li>Tu acredita que vida muda em 7 dias sem trabalho honesto</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section is-muted" id="faq" aria-labelledby="faq-title">
+      <div class="shell faq-wrap">
+        <div>
+          <p class="eyebrow">Garantia e dúvidas</p>
+          <h2 id="faq-title">Assiste, abre o caderno e decide com calma.</h2>
+          <p class="section-lead">Tu tem 7 dias de garantia incondicional. Se não fizer sentido, pede reembolso dentro do prazo.</p>
+          <a href="https://pay.kiwify.com.br/Io087cv" class="cta" data-checkout>Quero começar por R$67</a>
+        </div>
+        <div>
+          <details>
+            <summary>Isso é mais um curso de produtividade?</summary>
+            <p>Não. Curso de produtividade vende técnica solta. Aqui tu recebe uma leitura clínica aplicada e um plano simples para executar teus deveres com a semana real.</p>
+          </details>
+          <details>
+            <summary>Isso substitui terapia?</summary>
+            <p>Não. Terapia é um processo profundo e contínuo. A Rotina sem Neurose é uma aula prática com caderno, plano de 14 dias e revisão guiada.</p>
+          </details>
+          <details>
+            <summary>E se eu tenho TDAH ou faço tratamento?</summary>
+            <p>Mantém teu acompanhamento. A proposta aqui é organizar a camada prática: sono, estímulo, fuga, sentido, deveres e constância.</p>
+          </details>
+          <details>
+            <summary>O Anti-Procrastinador substitui o Diego?</summary>
+            <p>Não. Ele é uma ferramenta de revisão. Lê tuas respostas, aponta padrões de fuga e sugere ajustes concretos, mas não faz atendimento psicológico.</p>
+          </details>
+          <details>
+            <summary>Quanto tempo leva para aplicar?</summary>
+            <p>A aula tem 1h11. O plano dura 14 dias, com cerca de 10 a 15 minutos por dia depois da primeira passagem pelo caderno.</p>
+          </details>
+          <details>
+            <summary>O que acontece depois da compra?</summary>
+            <p>Tu recebe acesso imediato à área de membros por e-mail: aula, caderno, plano de 14 dias e instruções do Anti-Procrastinador.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section is-dark final" aria-labelledby="final-title">
+      <div class="narrow">
+        <p class="eyebrow">A escolha</p>
+        <h2 id="final-title">Mais uma lista no domingo, ou 14 dias de execução honesta.</h2>
+        <p>Por R$67, tu recebe a masterclass, o caderno, o plano de 14 dias e o Anti-Procrastinador para começar hoje.</p>
+        <div class="hero-actions">
+          <a href="https://pay.kiwify.com.br/Io087cv" class="cta" data-checkout>Quero começar por R$67</a>
+          <p class="cta-note">Acesso imediato · Garantia incondicional de 7 dias</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="shell footer-inner">
+      <p>Rotina sem Neurose — Diego Moreira · Psicólogo Clínico · Todos os direitos reservados.</p>
+      <a href="mailto:diegopm07@gmail.com">Contato</a>
+    </div>
+  </footer>
+
+  <div class="mobile-buy-bar" aria-label="Compra">
+    <span>R$67 <small>garantia de 7 dias</small></span>
+    <a href="https://pay.kiwify.com.br/Io087cv" class="cta" data-checkout>Começar</a>
+  </div>
+
+  <script>
+    const CHECKOUT_URL = "https://pay.kiwify.com.br/Io087cv";
+
+    function trackCheckout() {
+      if (window.fbq) {
+        fbq("track", "AddToCart", { value: 67, currency: "BRL" });
+      }
+    }
+
+    document.querySelectorAll("[data-checkout]").forEach((button) => {
+      button.addEventListener("click", () => {
+        trackCheckout();
+      });
+    });
+  </script>
+</body>
+</html>
