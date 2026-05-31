@@ -882,6 +882,9 @@ fbq('track', 'PageView');
         width: auto;
       }
     }
+
+    .rv { opacity: 0; transform: translateY(26px); transition: opacity .8s ease, transform .8s cubic-bezier(.2,.7,.3,1); }
+    .rv.in { opacity: 1; transform: none; }
   </style>
 </head>
 <body>
@@ -927,7 +930,7 @@ fbq('track', 'PageView');
 
   <main>
     <section class="section" id="metodo" aria-labelledby="metodo-title">
-      <div class="shell compact-grid">
+      <div class="shell compact-grid rv">
         <div>
           <p class="eyebrow">O mecanismo</p>
           <h2 id="metodo-title">O teu problema não é só agenda. É fuga.</h2>
@@ -948,7 +951,7 @@ fbq('track', 'PageView');
     </section>
 
     <section class="section is-muted" aria-labelledby="retratos-title">
-      <div class="shell">
+      <div class="shell rv">
         <p class="eyebrow">Os 3 retratos</p>
         <h2 id="retratos-title">Provavelmente tu é um destes três.</h2>
         <p class="section-lead">O problema não é genérico. Toda paralisia tem uma cara. Olha qual delas é a tua.</p>
@@ -973,14 +976,14 @@ fbq('track', 'PageView');
     </section>
 
     <section class="section is-muted" id="diego" aria-labelledby="diego-title">
-      <div class="shell author">
+      <div class="shell author rv">
         <div class="author-photo">
           <img src="foto-diego.jpg" width="1000" height="680" loading="lazy" alt="Diego Moreira sorrindo em seu consultório">
         </div>
         <div>
           <p class="eyebrow">Autoridade clínica</p>
           <h2 id="diego-title">Tu não é um caso perdido. Tu é um caso comum.</h2>
-          <p>Sou Diego Moreira, psicólogo clínico, atendo há pelo menos 5 anos. Atendo no consultório, supervisiono outros psicoterapeutas, e trabalho com um único tipo de homem: aquele que sabe exatamente o que devia fazer, mas trava no momento de executar.</p>
+          <p>Sou Diego Moreira, psicólogo clínico, atendo há cerca de 10 anos. Atendo no consultório, supervisiono outros psicoterapeutas, e trabalho com um único tipo de homem: aquele que sabe exatamente o que devia fazer, mas trava no momento de executar.</p>
           <div class="credential">Psicólogo clínico · Supervisor de psicoterapeutas</div>
           <p>Engenheiros. Programadores. Médicos. Empresários. Pais de família. Inteligentes. Funcionais por fora. Travados no mesmo padrão há anos por dentro.</p>
           <p>O que eu descobri em dez anos atendendo esse cara é que o problema dele nunca foi falta de inteligência. Foi tratamento errado. Ele foi tratado como TDAH quando o problema era moral. Foi tratado como falta de disciplina quando o problema era afetivo.</p>
@@ -991,7 +994,7 @@ fbq('track', 'PageView');
     </section>
 
     <section class="section" id="principios" aria-labelledby="principios-title">
-      <div class="shell">
+      <div class="shell rv">
         <p class="eyebrow">A solução</p>
         <h2 id="principios-title">Os 4 movimentos da reconstrução</h2>
         <p class="section-lead">A ordem é simples: primeiro sustentar o corpo, depois ordenar deveres, reduzir a fantasia e executar com o dia real.</p>
@@ -1022,7 +1025,7 @@ fbq('track', 'PageView');
     </section>
 
     <section class="section is-dark" id="oferta" aria-labelledby="oferta-title">
-      <div class="shell">
+      <div class="shell rv">
         <p class="eyebrow">O que tu recebe</p>
         <h2 id="oferta-title">Uma aula, um caderno e 14 dias para sair da fantasia.</h2>
         <p class="section-lead">Tu compra uma forma de ler tua fuga, reorganizar teus deveres e montar uma rotina que aguenta uma terça-feira real.</p>
@@ -1059,7 +1062,7 @@ fbq('track', 'PageView');
     </section>
 
     <section class="section" aria-labelledby="encaixe-title">
-      <div class="shell">
+      <div class="shell rv">
         <p class="eyebrow">Encaixe</p>
         <h2 id="encaixe-title">É pra ti se tu sabe o que deve fazer e foge mesmo assim.</h2>
         <div class="fit-grid">
@@ -1086,7 +1089,7 @@ fbq('track', 'PageView');
     </section>
 
     <section class="section is-muted" id="faq" aria-labelledby="faq-title">
-      <div class="shell faq-wrap">
+      <div class="shell faq-wrap rv">
         <div>
           <p class="eyebrow">Garantia e dúvidas</p>
           <h2 id="faq-title">Assiste, abre o caderno e decide com calma.</h2>
@@ -1123,7 +1126,7 @@ fbq('track', 'PageView');
     </section>
 
     <section class="section is-dark final" aria-labelledby="final-title">
-      <div class="narrow">
+      <div class="narrow rv">
         <p class="eyebrow">A escolha</p>
         <h2 id="final-title">Mais uma lista no domingo, ou 14 dias de execução honesta.</h2>
         <p>Por R$67, tu recebe a masterclass, o caderno, o plano de 14 dias e o Anti-Procrastinador para começar hoje.</p>
@@ -1146,6 +1149,13 @@ fbq('track', 'PageView');
     <span>R$67 <small>garantia de 7 dias</small></span>
     <a href="https://pay.kiwify.com.br/Io087cv" class="cta" data-checkout>Começar</a>
   </div>
+
+  <script>
+    const io = new IntersectionObserver((es) => {
+      es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: .12 });
+    document.querySelectorAll('.rv').forEach(el => io.observe(el));
+  </script>
 
   <script>
     const CHECKOUT_URL = "https://pay.kiwify.com.br/Io087cv";
