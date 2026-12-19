@@ -888,7 +888,21 @@ fbq('track', 'PageView');
   </style>
 <link rel="canonical" href="https://rsn.odiegomoreira.com.br/">
 <style>.rv{opacity:1!important;transform:none!important}a:focus-visible,summary:focus-visible{outline:3px solid currentColor;outline-offset:4px}h1,h2{overflow-wrap:break-word;text-wrap:balance} .mobile-buy-bar[hidden]{display:none!important}</style>
-</head>
+<style>
+.dm-demo{--tone:#754606;--tint:#f3eee2;background:var(--tint);color:#182328;padding:clamp(36px,5vw,76px) 0;text-align:left;font:17px/1.55 system-ui,sans-serif}
+.dm-demo .dm-wrap{display:grid;grid-template-columns:1fr 1.04fr;gap:6%;align-items:center;margin:auto;width:min(89%,1050px)}
+.dm-demo .dm-label{font:700 12px/1.4 system-ui;letter-spacing:.12em;text-transform:uppercase;color:var(--tone)}
+.dm-demo h2{font:normal clamp(30px,3.6vw,48px)/1.08 Georgia,serif;letter-spacing:-.025em;margin:14px 0 20px;color:var(--tone);text-align:left}
+.dm-demo p{font:inherit;letter-spacing:normal;color:inherit;margin:0 0 16px}
+.dm-demo .dm-paper{background:#fffdf7;padding:clamp(18px,3vw,34px);box-shadow:0 10px 24px #14263a0f;border:1px solid #0002;border-top:5px solid var(--tone);border-radius:4px}
+.dm-demo .dm-item{border-top:1px solid #172d3333;padding:15px 0;display:grid;grid-template-columns:26px 1fr;gap:9px;font-size:16px}
+.dm-demo .dm-item:last-child{padding-bottom:0}.dm-demo b{display:block;color:var(--tone);font-weight:700}.dm-demo .dm-n{font:italic 20px Georgia;color:var(--tone)}.dm-demo a{color:var(--tone);font-weight:700;display:inline-block;text-underline-offset:4px;text-decoration:underline;padding:9px 0}
+.dm-demo a:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+@media(max-width:760px){.dm-demo .dm-wrap{grid-template-columns:1fr;gap:20px}.dm-demo h2{font-size:32px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
+<style>body .section{padding-block:clamp(42px,5vw,74px)}.hero .hero-photo img{border-radius:18px}.top-links a{padding-block:11px}.hero h1{font-size:clamp(2.2rem,5.3vw,4.6rem);line-height:1.05}.hero .hero-actions .cta{background:#754606;color:white}.hero .hero-actions .cta:hover{background:#502e00}.hero .hero-actions .cta-note{color:#4d4b44}body .hero{padding-block:clamp(28px,5vw,68px)}</style>
+<style>body{overflow-wrap:break-word}section[id]{scroll-margin-top:16px}body .mobile-buy-bar{padding-bottom:max(10px,env(safe-area-inset-bottom))}body summary{min-height:44px}body .cta{white-space:normal;text-align:center}body .dm-demo .dm-label{margin-bottom:12px}</style></head>
 <body>
   <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1395509698785511&ev=PageView&noscript=1" alt=""></noscript>
 
@@ -896,7 +910,7 @@ fbq('track', 'PageView');
     <div class="shell topline-inner">
       <div class="brand">Rotina sem Neurose</div>
       <nav class="top-links" aria-label="Navegação principal">
-        <a href="#metodo">Método</a>
+        <a href="#amostra">Exercício</a>
         <a href="#diego">Diego</a>
         <a href="#oferta">Oferta</a>
         <a href="#faq">FAQ</a>
@@ -931,7 +945,8 @@ fbq('track', 'PageView');
   </header>
 
   <main>
-    <section class="section" id="metodo" aria-labelledby="metodo-title">
+    <section class="dm-demo" id="amostra"><div class="dm-wrap"><div><div class="dm-label">Caderno de ativação · exercício 04</div><h2>Desenha teu Sistema Solar.</h2><p>Imagina que teu filho ficou doente. A reunião, o treino e a lista de compras continuam na agenda. Se na tua lista tudo é prioridade, quem é que decide o que cai?</p><a href="#principios">Ver os quatro movimentos ↓</a></div><div class="dm-paper"><p class="dm-label">Mapa do Sistema Solar · versão curta</p><div class="dm-item"><span class="dm-n" aria-hidden="true">01</span><div><b>Sol</b>Qual é o valor em torno do qual tu organiza a semana?</div></div><div class="dm-item"><span class="dm-n" aria-hidden="true">02</span><div><b>Planetas internos</b>Que compromissos ajudam a sustentar esse valor?</div></div><div class="dm-item"><span class="dm-n" aria-hidden="true">03</span><div><b>Plutões</b>O que tu pode deixar pra depois quando o dia aperta?</div></div></div></div></section>
+<section class="section" id="metodo" aria-labelledby="metodo-title">
       <div class="shell compact-grid rv">
         <div>
           <p class="eyebrow">O mecanismo</p>
@@ -1174,5 +1189,38 @@ fbq('track', 'PageView');
     new IntersectionObserver(([e])=>{buyBar.hidden=e.boundingClientRect.bottom>0}).observe(firstAction);
   }
   </script>
+<script>
+(()=> {
+ const params=new URLSearchParams(location.search);
+ const code='rsn';
+ let arm='';
+ if(code==='rsn'){
+   arm='a';
+   try {
+     const key='rsn-headline-v1';
+     arm=sessionStorage.getItem(key);
+     if(!['a','b'].includes(arm)){arm=Math.random()<.5?'a':'b';sessionStorage.setItem(key,arm)}
+   } catch {arm='a'}
+   if(arm==='b')document.querySelector('h1').textContent='Tu planejou a semana. E quando a terça dá errado?';
+   document.documentElement.dataset.variant=arm;
+ }
+ const tag=code+(arm?'-h1-'+arm:'-v2');
+ for(const e of document.links){
+   const u=new URL(e.href);
+   const paid=u.hostname==='pay.kiwify.com.br';
+   const internal=code==='bio'&&(['cdt','rsn','mhp'].some(h=>u.hostname===h+'.odiegomoreira.com.br')||u.pathname==='/propedeutico/');
+   if(!paid&&!internal)continue;
+   for(const k of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','src','sck']){
+     const v=params.get(k);
+     if(v&&/^[a-zA-Z0-9_.-]{1,64}$/.test(v)&&!u.searchParams.has(k))u.searchParams.set(k,v);
+   }
+   if(internal&&!u.searchParams.has('src'))u.searchParams.set('src','bio');
+   if(paid&&!u.searchParams.has('sck'))u.searchParams.set('sck',tag);
+   e.href=u.href;
+   if(paid&&code==='rsn')e.addEventListener('click',()=>window.fbq?.('trackCustom','RotinaCheckout',{variant:arm}));
+ }
+ if(code==='rsn')window.fbq?.('trackCustom','RotinaHeadline',{variant:arm});
+})();
+</script>
 </body>
 </html>

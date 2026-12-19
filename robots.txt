@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rsn.odiegomoreira.com.br/sitemap.xml
